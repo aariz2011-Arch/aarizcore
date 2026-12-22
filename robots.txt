@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://aariz2011-Arch.github.io/aarizcore/sitemap.xml
